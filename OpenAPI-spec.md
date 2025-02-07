@@ -36,3 +36,10 @@ Failed to obtain schema from cell
 
 # Changes
 in order to have the code-generator generate actual TYPES (`class` or `enum`) all `schema` and `enum` elements embedded in `#/paths/` ~MUST~ SHOULD be moved to the `#/components/schemas/` section of the spec.  will probably also want to move enums out of types so they can be shared across types rather than being generated as inner-enums that are completely unshared across model types.
+
+# Other Resources
+* [Nice overview of OpenAPI (3.1)](https://docs.bump.sh/guides/openapi/specification/v3.1/introduction/what-is-openapi/)
+* Official OpenAPI specs
+  * [v3.0.3](https://swagger.io/specification/v3/) (Swagger)
+  * [v3.1.0](https://spec.openapis.org/oas/v3.1.0) (OpenAPIs.org)
+  * [v3.1.1](https://swagger.io/specification/) (Swagger; as of 2025-02-07)
