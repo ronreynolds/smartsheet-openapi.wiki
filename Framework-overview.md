@@ -1,4 +1,4 @@
-the purpose of this wiki is to document the basic use patterns of the OpenAPI-generated Java code.
+the purpose of this wiki is to document the OpenAPI-generated Java code and a few extensions to hopefully make using it a bit easier.
 
 # `ApiClient`
 the core of the framework is an instance of `ApiClient` which wraps the selected HTTP client, JSON-processor, etc.  
