@@ -10,7 +10,8 @@ the purpose of this project is to make it possible to generate code in any reaso
 
 # Progress to date
 so far this project has:
-# refactored the OpenAPI spec sufficiently to parse and process it into Java code
-# basic testing of the simplest Apis (ServerInfo and Users) to verify they work for reading server and user information
-# determined that the SheetsApi doesn't work yet (issues with processing the JSON in the response, presumably because the endpoint claims it can return multiple MIME types ("application/json", "application/pdf", "application/vnd.ms-excel", "text/csv")
+* refactored the OpenAPI spec sufficiently to parse and process it into Java code
+* basic testing of the simplest Apis (`ServerInfo` and `Users`) to verify they work for reading server and user information
+* determined that the SheetsApi doesn't work yet
+  * issues with processing the JSON in the response, presumably because the endpoint claims it can return multiple MIME types ("application/json", "application/pdf", "application/vnd.ms-excel", "text/csv")
   * most likely these will need to be teased apart into different endpoints so that the client can know, a priori, what the response will at least basically look like.
