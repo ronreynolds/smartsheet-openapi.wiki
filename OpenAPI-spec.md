@@ -39,6 +39,8 @@ in order to have the code-generator generate actual TYPES (`class` or `enum`) al
 
 # Other Resources
 * [Nice overview of OpenAPI (3.1)](https://docs.bump.sh/guides/openapi/specification/v3.1/introduction/what-is-openapi/)
+* [More interesting OpenAPI pointers](https://www.speakeasy.com/openapi/schemas/enums)
+  * in particular this article mentions using a single-value `enum` as a constant (which the Smartsheet spec uses)
 * Official OpenAPI specs
   * [v3.0.3](https://swagger.io/specification/v3/) (Swagger)
   * [v3.1.0](https://spec.openapis.org/oas/v3.1.0) (OpenAPIs.org)
